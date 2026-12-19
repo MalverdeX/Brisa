@@ -16,7 +16,15 @@ Desde la versión 5.1.1, Brisa comprueba la última versión estable en GitHub a
 
 Si la red o los permisos impiden actualizar, puedes descargar la última versión desde el enlace de arriba. Cierra Brisa antes de sustituir el archivo. El alias y las salas se guardan por separado. Se conserva una copia del ejecutable anterior con la extensión .brisa-backup.
 
-## Configuración de audio en Brisa 5.4
+## Perfil e interfaz en Brisa 5.5
+
+**Editar nombre.** Pulsa tu alias o el lápiz junto a tu foto, abajo a la izquierda. También puedes pulsar tu propio nombre en la sala. Escribe el nuevo alias y pulsa Enter o Guardar nombre. Si está ocupado, elige otro. El cambio se refleja en la sala sin desconectar la voz. Los mensajes anteriores mantienen su autor original.
+
+**Cambiar foto.** Elige una foto cuadrada de al menos 96 × 96 píxeles. Brisa centra el recorte y guarda una copia reducida. Si elegiste la foto en una versión anterior, vuelve a seleccionar el archivo original para mejorar la calidad. Haz clic derecho o izquierdo sobre el nombre de un participante para ver su foto ampliada a 96 × 96 encima del nombre y los controles de volumen.
+
+La interfaz se adapta a la escala de Windows al iniciar. Para compartir fotos en alta calidad y cambiar de alias sin salir de una sala, el servidor debe admitir Brisa 5.5. En servidores antiguos puedes editar tu nombre desde Inicio.
+
+## Configuración de audio
 
 Pulsa el engranaje junto a tu alias, abajo a la izquierda. Puedes cambiar dispositivos tanto desde el inicio como durante una llamada. La selección se guarda en este perfil de Windows.
 
@@ -43,7 +51,7 @@ Estos cambios solo afectan a tu reproducción. Se guardan en tu perfil local por
 - Al abrir una sala entras en **Solo texto**. La columna derecha muestra a todos los conectados y el canal de cada persona.
 - Pulsa el nombre de un canal para entrar con el micrófono apagado. Las personas aparecen debajo del canal y un aro verde indica quién está hablando en el tuyo. El reloj cuenta tu tiempo en ese canal.
 - **Salir de voz** corta el audio y te deja en la sala. **Salir de la sala** desconecta también el chat. Puedes volver desde Mis salas.
-- **Cambiar foto**, debajo del alias, permite elegir una imagen JPG, PNG o BMP. Si ya tienes foto, también puedes quitarla. Los participantes reciben una miniatura cuadrada de 24 × 24 píxeles mientras estás conectado. La foto original queda en tu equipo.
+- **Cambiar foto**, debajo del alias, permite elegir una imagen JPG, PNG o BMP. Si ya tienes foto, también puedes quitarla. Los participantes reciben una miniatura cuadrada de 96 × 96 píxeles (24 × 24 en clientes antiguos) mientras estás conectado. La foto original queda en tu equipo.
 
 Los servidores creados con Brisa 5.1 en otras cuentas necesitan actualizar su Worker para admitir fotos y desconexión de voz. Los servidores nuevos desde 5.2 ya incluyen estos cambios.
 
@@ -69,6 +77,8 @@ Los invitados consumen parte de la cuota de la cuenta que aloja la sala. Los lí
 ## Componentes
 
 Brisa utiliza Opus para la voz. [Licencia de Opus](OPUS-LICENSE.txt).
+
+
 
 
 
