@@ -10,7 +10,15 @@ Habla con tus amigos desde casa. Las salas permanecen disponibles aunque el crea
 2. Cierra la versión anterior, abre el archivo y elige tu alias.
 3. Para entrar como invitado solo necesitas el código de la sala.
 
-## Actualizaciones automáticas
+## Actualizar desde Brisa 5.6
+
+Pulsa **Actualizaciones** en Inicio o abre el engranaje junto a tu alias y pulsa **Actualizaciones**. Verás qué versión tienes en uso. Con **Buscar actualizaciones** puedes comprobar si hay una nueva sin abrir el navegador ni iniciar sesión en GitHub.
+
+Si hay una versión nueva, Brisa muestra el progreso, comprueba el archivo y lo prepara automáticamente. Pulsa **Reiniciar Brisa ahora** para usarla o **Más tarde** para continuar. Si estás en una sala, se te pedirá confirmación antes de cerrar la llamada. Un punto verde en el engranaje indica que hay una actualización lista. Si la descarga falla, usa **Reintentar**.
+
+Las versiones 5.1.1 a 5.5 ya descargan actualizaciones automáticamente. Si usas una de ellas, abre Brisa con Internet, espera a que termine la descarga y vuelve a abrirla para acceder al nuevo panel.
+
+### Comprobación automática
 
 Desde la versión 5.1.1, Brisa comprueba la última versión estable en GitHub al abrirse y cada seis horas. Si hay una más reciente, descarga Brisa.exe y comprueba su tamaño y su SHA-256 con los datos que publica GitHub. La actualización se activa al volver a abrir Brisa. La llamada en curso continúa.
 
@@ -77,6 +85,7 @@ Los invitados consumen parte de la cuota de la cuenta que aloja la sala. Los lí
 ## Componentes
 
 Brisa utiliza Opus para la voz. [Licencia de Opus](OPUS-LICENSE.txt).
+
 
 
 
