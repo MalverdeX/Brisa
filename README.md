@@ -16,6 +16,16 @@ Desde la versión 5.1.1, Brisa comprueba la última versión estable en GitHub a
 
 Si la red o los permisos impiden actualizar, puedes descargar la última versión desde el enlace de arriba. Cierra Brisa antes de sustituir el archivo. El alias y las salas se guardan por separado. Se conserva una copia del ejecutable anterior con la extensión .brisa-backup.
 
+## Salas y voz en Brisa 5.2
+
+- **Crear sala** abre el espacio con un canal General. Pulsa **+ Nuevo canal** para añadir otros y el lápiz para cambiar un nombre. Con **Copiar invitación** puedes invitar a tus amigos.
+- Al abrir una sala entras en **Solo texto**. La columna **En la sala** muestra a todos los conectados y el canal de cada persona.
+- Pulsa el nombre de un canal para entrar con el micrófono apagado. Las personas aparecen debajo del canal y un aro verde indica quién está hablando en el tuyo. El reloj cuenta tu tiempo en ese canal.
+- **Salir de voz** corta el audio y te deja en la sala. **Salir de la sala** desconecta también el chat. Puedes volver desde Mis salas.
+- **Cambiar foto**, debajo del alias, permite elegir una imagen JPG, PNG o BMP. Si ya tienes foto, también puedes quitarla. Los participantes reciben una miniatura cuadrada de 24 × 24 píxeles mientras estás conectado. La foto original queda en tu equipo.
+
+Los servidores creados con Brisa 5.1 en otras cuentas necesitan actualizar su Worker para admitir fotos y desconexión de voz. Los servidores nuevos de 5.2 ya incluyen estos cambios.
+
 ## Para conversar
 Pulsa Unirme a una sala, pega la invitación BRISA51- completa y elige Entrar. No necesitas una cuenta. Pide un código nuevo si usabas uno BRISA5- en otro PC. La lista de salas de la versión anterior solo se importa automáticamente en el perfil vinculado al servidor original. El archivo antiguo se conserva.
 
@@ -38,3 +48,4 @@ Los invitados consumen parte de la cuota de la cuenta que aloja la sala. Los lí
 ## Componentes
 
 Brisa utiliza Opus para la voz. [Licencia de Opus](OPUS-LICENSE.txt).
+
