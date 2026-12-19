@@ -1,0 +1,40 @@
+# Brisa · Voz y chat para Windows
+
+[**Descargar Brisa.exe para Windows x64**](https://github.com/MalverdeX/Brisa/releases/latest/download/Brisa.exe) · [Versiones](https://github.com/MalverdeX/Brisa/releases)
+
+Habla con tus amigos desde casa. Las salas permanecen disponibles aunque el creador cierre Brisa.
+
+## Primer inicio
+
+1. Descarga Brisa.exe y guárdalo en una carpeta donde tengas permiso de escritura.
+2. Cierra la versión anterior, abre el archivo y elige tu alias.
+3. Para entrar como invitado solo necesitas el código de la sala.
+
+## Actualizaciones automáticas
+
+Desde la versión 5.1.1, Brisa comprueba la última versión estable en GitHub al abrirse y cada seis horas. Si hay una más reciente, descarga Brisa.exe y comprueba su tamaño y su SHA-256 con los datos que publica GitHub. La actualización se activa al volver a abrir Brisa. La llamada en curso continúa.
+
+Si la red o los permisos impiden actualizar, puedes descargar la última versión desde el enlace de arriba. Cierra Brisa antes de sustituir el archivo. El alias y las salas se guardan por separado. Se conserva una copia del ejecutable anterior con la extensión .brisa-backup.
+
+## Para conversar
+Pulsa Unirme a una sala, pega la invitación BRISA51- completa y elige Entrar. No necesitas una cuenta. Pide un código nuevo si usabas uno BRISA5- en otro PC. La lista de salas de la versión anterior solo se importa automáticamente en el perfil vinculado al servidor original. El archivo antiguo se conserva.
+
+La invitación incluye el identificador público del servidor y permite entrar a quien la tenga. Compártela en privado. El servidor aloja el texto y los canales. Usa Ctrl+M para activar o silenciar el micrófono.
+
+## Para crear salas
+Si ves Crear sala, tu perfil ya está vinculado. Dale un nombre a la sala y pulsa Copiar invitación. Los amigos pueden volver aunque hayas cerrado Brisa.
+
+Si ves Vincular Cloudflare, crea o usa tu propia cuenta en https://dash.cloudflare.com/ y habilita workers.dev en Workers & Pages. Puedes usar Workers Free. Brisa no cambia tu plan. Si ya tienes un plan de pago, se aplican sus tarifas.
+
+1. Pulsa Vincular Cloudflare y después Vincular. Deja abierta la aplicación. Descarga temporalmente Node.js y Wrangler, que usan memoria y disco adicionales.
+2. Aprueba Wrangler en tu navegador predeterminado. Necesita leer la cuenta y el usuario y publicar Workers. Comprueba que usas tu propia cuenta.
+3. Confirma la cuenta de destino en la ventana de Windows. Si hay varias, No pasa a la siguiente. Cancelar detiene la selección.
+4. Brisa publica un Worker nuevo con nombre aleatorio. Cuando termine, pulsa Crear sala. Si falla después de publicar, revisa Workers & Pages antes de volver a intentarlo porque puede haber quedado un Worker sin vincular.
+
+Cada perfil de Windows admite un servidor propio y salas invitadas de muchos servidores. El permiso de creación está cifrado para ese perfil en %LOCALAPPDATA%\Brisa\hosting51.dat. El perfil y las claves de administración de las salas están en perfil51.dat. No compartas esos archivos ni borres el perfil. Otra persona que use tu misma sesión de Windows también podrá crear salas. No hay recuperación automática tras reinstalar Windows.
+
+Los invitados consumen parte de la cuota de la cuenta que aloja la sala. Los límites se describen en https://developers.cloudflare.com/durable-objects/platform/pricing/
+
+## Componentes
+
+Brisa utiliza Opus para la voz. [Licencia de Opus](OPUS-LICENSE.txt).
