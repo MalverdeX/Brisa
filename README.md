@@ -1,4 +1,4 @@
-# Brisa 6.1 · Voz, pantalla y chat para Windows
+# Brisa 6.2 · Voz, pantalla y chat para Windows
 
 [**Descargar Brisa.exe para Windows x64**](https://github.com/MalverdeX/Brisa/releases/latest/download/Brisa.exe) · [Versiones](https://github.com/MalverdeX/Brisa/releases)
 
@@ -10,7 +10,13 @@ Habla con tus amigos desde casa. Las salas permanecen disponibles aunque el crea
 2. Cierra la versión anterior, abre el archivo y elige tu alias.
 3. Para entrar como invitado solo necesitas el código de la sala.
 
-## Pantalla completa y volumen en Brisa 6.1
+## Ventana adaptable en Brisa 6.2
+
+Arrastra los bordes o las esquinas para cambiar el tamaño de la ventana. Al maximizar o pulsar **F11**, las barras laterales se mantienen en los extremos y el chat aprovecha el ancho y la altura disponibles. La letra conserva su tamaño para la escala de Windows. El cuadro de escritura permanece abajo. En una ventana más alta caben más mensajes, canales y participantes.
+
+La transmisión se adapta al panel central y conserva las proporciones de la imagen. Si el vídeo y el panel tienen formas diferentes, puede quedar espacio alrededor del vídeo para evitar recortes.
+
+## Pantalla completa y volumen
 
 - **Toda la aplicación**. Pulsa **F11** para ocultar los bordes y ocupar el monitor. Pulsa F11 otra vez para volver. También puedes maximizar la ventana desde la barra de título.
 - **Solo la transmisión**. Haz doble clic sobre la imagen o pulsa **Pantalla completa**. El vídeo conserva sus proporciones. Mueve el ratón para mostrar los controles. Pulsa **Esc** o vuelve a hacer doble clic para regresar a la vista anterior. **Ampliar** mantiene el vídeo dentro de la ventana de Brisa.
