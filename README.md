@@ -1,4 +1,4 @@
-# Brisa 6.0 · Voz, pantalla y chat para Windows
+# Brisa 6.1 · Voz, pantalla y chat para Windows
 
 [**Descargar Brisa.exe para Windows x64**](https://github.com/MalverdeX/Brisa/releases/latest/download/Brisa.exe) · [Versiones](https://github.com/MalverdeX/Brisa/releases)
 
@@ -10,6 +10,12 @@ Habla con tus amigos desde casa. Las salas permanecen disponibles aunque el crea
 2. Cierra la versión anterior, abre el archivo y elige tu alias.
 3. Para entrar como invitado solo necesitas el código de la sala.
 
+## Pantalla completa y volumen en Brisa 6.1
+
+- **Toda la aplicación**. Pulsa **F11** para ocultar los bordes y ocupar el monitor. Pulsa F11 otra vez para volver. También puedes maximizar la ventana desde la barra de título.
+- **Solo la transmisión**. Haz doble clic sobre la imagen o pulsa **Pantalla completa**. El vídeo conserva sus proporciones. Mueve el ratón para mostrar los controles. Pulsa **Esc** o vuelve a hacer doble clic para regresar a la vista anterior. **Ampliar** mantiene el vídeo dentro de la ventana de Brisa.
+- **Volumen del directo**. Haz clic derecho sobre el vídeo y arrastra el deslizador entre 0 y 150 %. Puedes usar la rueda con el menú abierto. **Restablecer** vuelve al 100 %. Pulsa Esc o haz clic fuera para cerrar el menú. El cambio es local y las voces mantienen su propio volumen.
+
 ## Compartir pantalla en Brisa 6.0
 
 Actualiza tanto el equipo que comparte como los que van a mirar. Puedes seguir hablando y escribiendo con quienes usen versiones anteriores.
@@ -17,7 +23,7 @@ Actualiza tanto el equipo que comparte como los que van a mirar. Puedes seguir h
 1. Entra en un canal de voz y pulsa **Compartir pantalla** encima del micrófono. Elige un monitor o una ventana abierta. Usa **Siguiente** para ver más fuentes.
 2. Elige la calidad y pulsa **Iniciar directo**. Empieza con 720p a 30 FPS. Si la conexión tiene poca subida o se corta la voz, detén el directo y vuelve a compartir en 480p a 15 FPS. También puedes elegir 1080p a 30 o 60 FPS. Son objetivos que dependen del equipo y la red.
 3. Cada compañero del canal decide si pulsa **EN DIRECTO · Ver** bajo tu nombre. Solo se envía vídeo a quienes lo solicitan. El contador junto a **Detener** muestra cuántos están mirando.
-4. El vídeo ocupa el centro. **Ampliar** aprovecha la ventana completa. Ajusta el volumen del directo con **−** y **+**. Para recuperar los mensajes y tu borrador, pulsa **Volver al chat** o elige un canal de texto. La llamada continúa.
+4. El vídeo ocupa el centro. **Ampliar** aprovecha la ventana de Brisa. Ajusta el volumen del directo con el botón derecho sobre la imagen o con **−** y **+**. Para recuperar los mensajes y tu borrador, pulsa **Volver al chat** o elige un canal de texto. La llamada continúa.
 5. Quien transmite puede pulsar **Detener** en cualquier momento. Salir del canal de voz o cambiar de canal también corta la transmisión. Si minimizas la ventana compartida, la imagen puede quedar en pausa. Usa **Detener** para terminar.
 
 **Privacidad.** Al compartir un monitor se puede ver todo lo que aparece en él. Algunas ventanas protegidas o aceleradas pueden aparecer en negro. Si usas **Incluir el sonido del PC**, se comparte también el sonido de otras aplicaciones y avisos, aunque elijas una sola ventana. Brisa solicita a Windows excluir su propio audio. El sonido del PC empieza desactivado y es independiente de tu micrófono.
