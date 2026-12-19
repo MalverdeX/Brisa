@@ -16,7 +16,16 @@ Desde la versión 5.1.1, Brisa comprueba la última versión estable en GitHub a
 
 Si la red o los permisos impiden actualizar, puedes descargar la última versión desde el enlace de arriba. Cierra Brisa antes de sustituir el archivo. El alias y las salas se guardan por separado. Se conserva una copia del ejecutable anterior con la extensión .brisa-backup.
 
-## Chat y audio en Brisa 5.3
+## Configuración de audio en Brisa 5.4
+
+Pulsa el engranaje junto a tu alias, abajo a la izquierda. Puedes cambiar dispositivos tanto desde el inicio como durante una llamada. La selección se guarda en este perfil de Windows.
+
+- **Entrada** permite elegir el micrófono. Al cambiarlo se apaga la transmisión hasta que la reactives. Con el micro apagado, pulsa **Probar micrófono** y habla para ver el nivel. Esta prueba es local y termina al pulsar Detener prueba o cerrar el panel.
+- **Salida** permite elegir auriculares o altavoces. **Probar sonido** reproduce dos tonos en la salida elegida, incluso si has silenciado la llamada en Brisa. Baja el volumen antes de probar.
+- **Voz recibida** muestra la señal de los participantes antes del silencio y el volumen individual. Si se mueve y no escuchas, revisa la salida, el mezclador de Windows y los controles de silencio de Brisa. Si no se mueve, confirma que ambos estén en el mismo canal y que la otra persona tenga activo su micrófono.
+- Si conectas un dispositivo, vuelve a abrir la lista para actualizarla. Si el elegido se desconecta, selecciona otro o vuelve a **Predeterminado de Windows**. La reproducción puede recuperarse sin reiniciar la aplicación.
+
+## Chat y volumen individual
 
 Los canales de voz aparecen a la izquierda, debajo de **Mensajes**. El chat de texto permanece en el centro al unirte a voz, cambiar de canal o salir de la llamada. Usa la rueda sobre la lista de voz para recorrer los canales. La columna derecha muestra a los miembros conectados.
 
@@ -60,5 +69,6 @@ Los invitados consumen parte de la cuota de la cuenta que aloja la sala. Los lí
 ## Componentes
 
 Brisa utiliza Opus para la voz. [Licencia de Opus](OPUS-LICENSE.txt).
+
 
 
