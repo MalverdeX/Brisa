@@ -1,4 +1,4 @@
-# Brisa 6.2 · Voz, pantalla y chat para Windows
+# Brisa 6.3 · Voz, pantalla y chat para Windows
 
 [**Descargar Brisa.exe para Windows x64**](https://github.com/MalverdeX/Brisa/releases/latest/download/Brisa.exe) · [Versiones](https://github.com/MalverdeX/Brisa/releases)
 
@@ -10,7 +10,11 @@ Habla con tus amigos desde casa. Las salas permanecen disponibles aunque el crea
 2. Cierra la versión anterior, abre el archivo y elige tu alias.
 3. Para entrar como invitado solo necesitas el código de la sala.
 
-## Ventana adaptable en Brisa 6.2
+## Cristal azul en Brisa 6.3
+
+La nueva interfaz usa paneles de azul oscuro, bordes finos y reflejos celestes. El efecto de cristal se dibuja dentro de Brisa. No necesitas habilitar las transparencias de Windows.
+
+## Ventana adaptable
 
 Arrastra los bordes o las esquinas para cambiar el tamaño de la ventana. Al maximizar o pulsar **F11**, las barras laterales se mantienen en los extremos y el chat aprovecha el ancho y la altura disponibles. La letra conserva su tamaño para la escala de Windows. El cuadro de escritura permanece abajo. En una ventana más alta caben más mensajes, canales y participantes.
 
